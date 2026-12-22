@@ -1,0 +1,2 @@
+title=Shadow Crypts
+version=1.2.0
